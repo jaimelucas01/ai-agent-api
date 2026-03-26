@@ -9,6 +9,8 @@ Recibe mensajes vía webhook y responde usando GPT-4o-mini de OpenAI.
 - Node.js + Express
 - OpenAI API
 - Deploy: Railway
+- ## Demo
+https://ai-agent-api-production-175e.up.railway.app/ping
 
 ## Endpoints
 - `POST /webhook` — recibe `{ "message": "tu pregunta" }` y devuelve `{ "reply": "respuesta" }`
